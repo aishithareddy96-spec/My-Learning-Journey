@@ -1,0 +1,16 @@
+Resoponse codes: 
+200 -> ok
+301 -> moved permanently
+403 -> forbidden
+404 -> not found
+500 -> internal server error.
+
+Django:
+Python 
+
+Commands:
+pip3 install Django -> to install Django
+django-admin startproject Project_name / py -m django startproject (myproject_name) -> to create a project 
+py manage.py runserver -> to run the manage.py in django 
+py manage.py startapp (app_name) -> to create an app -> to creates a new folder app and in settings "INSTALLED_APPS" add this new "app_name"
+-> usually only the main django has a urls.py but we can make new urls.py for each new "app_name" if they are independent tasks
